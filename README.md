@@ -14,9 +14,10 @@ duel Processor able to hit 150mhz, 520kb SRAM, and 16MBS of storage!
 
 
 # pictures
-<img width="591" height="651" alt="PCB FRONT" src="https://github.com/user-attachments/assets/3a05eac0-2ffc-4e17-8498-81a3666f13b4" />
 
-<img width="327" height="498" alt="PCB BACK" src="https://github.com/user-attachments/assets/efe25f61-36a7-4d7a-a71a-7ee8d914f756" />
+<img width="275" height="328" alt="image" src="https://github.com/user-attachments/assets/0e33256d-55ce-498f-8c97-0ac7da7b67eb" />
+
+
 
 <img width="4049" height="2860" alt="Schematic_Orion-RP2350-(phantom)_2026-09-25" src="https://github.com/user-attachments/assets/1bef8b7a-a771-4d73-b803-4fc91bd7c17d" />
 
